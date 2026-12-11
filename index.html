@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkyCast | Weather Dashboard</title>
+<meta name="description" content="Live temperature, humidity and wind speed for any city.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&amp;family=Unbounded:wght@700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>SkyCast</h1>
+  <form id="search">
+    <input id="city" aria-label="City name" placeholder="Search a city" value="Chennai" required>
+    <button>Search</button>
+  </form>
+  <p id="status" role="status"></p>
+  <section id="result" aria-label="Weather results" hidden>
+    <h2 id="place"></h2>
+    <p id="icon" aria-hidden="true"></p>
+    <p id="summary"></p>
+    <dl id="metrics" class="grid"></dl>
+    <h2>Next days</h2>
+    <ul id="days" class="grid"></ul>
+  </section>
+  <p><small>Weather data by <a href="https://open-meteo.com/">Open-Meteo</a></small></p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
